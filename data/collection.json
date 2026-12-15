@@ -4,7 +4,7 @@
     "sourceVersion": "1.6",
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
-    "recordCount": 89
+    "recordCount": 91
   },
   "records": [
     {
@@ -461,14 +461,14 @@
       "cp": 203,
       "form": null,
       "size": null,
-      "attack": null,
-      "defence": null,
-      "hpIV": null,
-      "status": "Review",
-      "role": null,
-      "notes": "Visible in Water 3★/4★ search; exact IVs not verified",
-      "source": "7 Dec screenshots",
-      "ivPercent": null,
+      "attack": 11,
+      "defence": 14,
+      "hpIV": 15,
+      "status": "Keep",
+      "role": "Future Golisopod / PvP",
+      "notes": "Male; 13.65 kg; approx. 0.54 m; caught 2026-09-13; appraisal IVs estimated; best regular of reviewed specimens; save 400 candy",
+      "source": "7 Dec screenshots / IMG_0265.webp",
+      "ivPercent": 0.8888888889,
       "sourceRow": 33
     },
     {
@@ -1430,6 +1430,38 @@
       "source": "IMG_2727.png / IMG_2729.webp",
       "ivPercent": 0.9111111111,
       "sourceRow": 93
+    },
+    {
+      "id": "P090",
+      "pokemon": "Wimpod",
+      "cp": 202,
+      "form": null,
+      "size": null,
+      "attack": 12,
+      "defence": 14,
+      "hpIV": 11,
+      "status": "Transferred",
+      "role": null,
+      "notes": "Female; 12.52 kg; approx. 0.51 m; caught 2026-12-14; appraisal IVs estimated; transfer confirmed 2026-12-15",
+      "source": "IMG_0263.webp / user confirmation",
+      "ivPercent": 0.8222222222,
+      "sourceRow": null
+    },
+    {
+      "id": "P091",
+      "pokemon": "Wimpod",
+      "cp": 84,
+      "form": "Shadow",
+      "size": null,
+      "attack": 1,
+      "defence": 8,
+      "hpIV": 3,
+      "status": "Keep",
+      "role": "Shadow collection / future Golisopod",
+      "notes": "Female; 3.34 kg lightest; approx. 0.38 m; caught 2026-12-04; appraisal IVs estimated; retain until better Shadow arrives",
+      "source": "IMG_0264.webp",
+      "ivPercent": 0.2666666667,
+      "sourceRow": null
     }
   ]
 }
