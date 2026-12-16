@@ -4,8 +4,8 @@
     "sourceVersion": "1.6",
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
-    "recordCount": 110,
-    "lastReviewedAt": "2026-12-16"
+    "recordCount": 112,
+    "lastReviewedAt": "2026-12-17"
   },
   "records": [
     {
@@ -161,10 +161,10 @@
       "attack": 14,
       "defence": 10,
       "hpIV": 13,
-      "status": "Keep",
-      "role": "Future Greninja",
-      "notes": "57 candy; heaviest personal record",
-      "source": "7 Dec screenshots",
+      "status": "Review",
+      "role": "Transfer candidate",
+      "notes": "17 Dec 2026 review: male; 10.81 kg; personal heaviest. CP549 preferred for future Greninja (estimated 12/13/15 vs 14/10/13); CP516 costume XXL retained for Showcase/collection. Transfer recommended, NOT confirmed. Height/size label obscured; do not infer XL. Previous 57 candy is historical.",
+      "source": "7 Dec screenshots / 17 Dec 2026 appraisal IMG_0337.webp",
       "ivPercent": 0.8222222222,
       "sourceRow": 14
     },
@@ -1767,6 +1767,38 @@
       "notes": "Preferred over Galarian CP121; 39.01 kg; no immediate investment. Appraisal IVs estimated from screenshot bars.",
       "source": "16 Dec 2026 review: appraisal screenshots / user confirmation",
       "ivPercent": 0.8444444444
+    },
+    {
+      "id": "P111",
+      "pokemon": "Froakie",
+      "cp": 549,
+      "form": null,
+      "size": null,
+      "attack": 12,
+      "defence": 13,
+      "hpIV": 15,
+      "status": "Keep",
+      "role": "Future Greninja",
+      "notes": "Male; 6.27 kg; caught 2026-12-16 around Johore. Preferred regular specimen over CP612 on overall IVs; no evolution/power-up confirmed; reserve final evolution for a verified Hydro Cannon opportunity. IVs estimated from appraisal bars.",
+      "source": "17 Dec 2026 review: IMG_0336.webp",
+      "ivPercent": 0.8888888889,
+      "sourceRow": null
+    },
+    {
+      "id": "P112",
+      "pokemon": "Froakie",
+      "cp": 516,
+      "form": "Costume",
+      "size": "XXL",
+      "attack": 12,
+      "defence": 4,
+      "hpIV": 6,
+      "status": "Keep",
+      "role": "Showcase / costume collection",
+      "notes": "Male; witch hat; 10.54 kg; XXL label visible; caught 2026-11-01 Shah Alam. Keep as Froakie for Showcase/collection; no battle investment. Height partially obscured. IVs estimated from appraisal bars.",
+      "source": "17 Dec 2026 review: IMG_0338.webp",
+      "ivPercent": 0.4888888889,
+      "sourceRow": null
     }
   ]
 }
