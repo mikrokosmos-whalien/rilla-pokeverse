@@ -4,7 +4,7 @@
     "sourceVersion": "1.6",
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
-    "recordCount": 91
+    "recordCount": 95
   },
   "records": [
     {
@@ -1461,6 +1461,70 @@
       "notes": "Female; 3.34 kg lightest; approx. 0.38 m; caught 2026-12-04; appraisal IVs estimated; retain until better Shadow arrives",
       "source": "IMG_0264.webp",
       "ivPercent": 0.2666666667,
+      "sourceRow": null
+    },
+    {
+      "id": "P092",
+      "pokemon": "Karrablast",
+      "cp": 775,
+      "form": null,
+      "size": "XL",
+      "attack": 8,
+      "defence": 15,
+      "hpIV": 4,
+      "status": "Keep",
+      "role": "Showcase / future Escavalier",
+      "notes": "Male; 11.26 kg; caught 2026-12-15; only Karrablast confirmed; save candy; IVs estimated",
+      "source": "IMG_0321.webp",
+      "ivPercent": 0.6,
+      "sourceRow": null
+    },
+    {
+      "id": "P093",
+      "pokemon": "Nidoran♂",
+      "cp": 34,
+      "form": null,
+      "size": null,
+      "attack": 10,
+      "defence": 5,
+      "hpIV": 15,
+      "status": "Keep",
+      "role": "Showcase review / future Nidoking",
+      "notes": "13.33 kg; large appraisal comment; exact size designation not visible; caught 2026-12-15; only male in family screenshot; IVs estimated",
+      "source": "IMG_0322.png / IMG_0323.webp",
+      "ivPercent": 0.6666666667,
+      "sourceRow": null
+    },
+    {
+      "id": "P094",
+      "pokemon": "Nidoran♀",
+      "cp": 444,
+      "form": null,
+      "size": "XL",
+      "attack": 15,
+      "defence": 6,
+      "hpIV": 14,
+      "status": "Keep",
+      "role": "Showcase",
+      "notes": "15.13 kg; heaviest; caught 2026-12-15; retain XL; IVs estimated",
+      "source": "IMG_0322.png / IMG_0324.webp",
+      "ivPercent": 0.7777777778,
+      "sourceRow": null
+    },
+    {
+      "id": "P095",
+      "pokemon": "Nidoran♀",
+      "cp": 354,
+      "form": null,
+      "size": null,
+      "attack": 6,
+      "defence": 13,
+      "hpIV": 12,
+      "status": "Keep",
+      "role": "Future Nidoqueen / PvP",
+      "notes": "5.66 kg; lightest; caught 2026-11-22; better PvP IV distribution than CP444; IVs estimated",
+      "source": "IMG_0322.png / IMG_0325.webp",
+      "ivPercent": 0.6888888889,
       "sourceRow": null
     }
   ]
