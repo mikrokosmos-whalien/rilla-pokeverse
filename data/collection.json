@@ -4,7 +4,7 @@
     "sourceVersion": "1.6",
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
-    "recordCount": 127,
+    "recordCount": 128,
     "lastReviewedAt": "2026-12-17"
   },
   "records": [
@@ -2039,6 +2039,22 @@
       "source": "17 Dec 2026 review: IMG_0375.webp",
       "ivPercent": 0.6222222222,
       "sourceRow": null
+    },
+    {
+      "id": "P128",
+      "pokemon": "Torracat",
+      "cp": 967,
+      "form": null,
+      "size": null,
+      "sourceRow": null,
+      "attack": 13,
+      "defence": 15,
+      "hpIV": 15,
+      "status": "Keep",
+      "role": "Future Incineroar",
+      "ivPercent": 0.9555555555555556,
+      "notes": "Male; 27 kg; 0.66 m; caught 2026-10-29 Shah Alam; estimated IVs 13/15/15. User confirms previously Litten; original Litten CP/record ID unknown, so do not merge or mark any existing Litten evolved without identification. 113 candy; final evolution costs 100. Hold Torracat for verified Blast Burn opportunity; Incineroar evolution NOT confirmed.",
+      "source": "17 Dec 2026 screenshots IMG_0380.png / IMG_0381.webp"
     }
   ]
 }
