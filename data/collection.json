@@ -4,8 +4,8 @@
     "sourceVersion": "1.6",
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
-    "recordCount": 128,
-    "lastReviewedAt": "2026-12-17"
+    "recordCount": 133,
+    "lastReviewedAt": "2026-12-22"
   },
   "records": [
     {
@@ -2055,6 +2055,86 @@
       "ivPercent": 0.9555555555555556,
       "notes": "Male; 27 kg; 0.66 m; date shown 2026-10-29, Shah Alam; user confirms egg-hatched origin; estimated IVs 13/15/15. User confirms previously hatched Litten; original Litten CP/record ID unknown, so do not merge or mark any existing Litten evolved without identification. 113 candy; final evolution costs 100. Hold Torracat for verified Blast Burn opportunity; Incineroar evolution NOT confirmed.",
       "source": "17 Dec 2026 screenshots IMG_0380.png / IMG_0381.webp"
+    },
+    {
+      "id": "P129",
+      "pokemon": "Tangela",
+      "cp": 1515,
+      "form": "Costume",
+      "size": null,
+      "attack": 2,
+      "defence": 4,
+      "hpIV": 4,
+      "status": "Keep",
+      "role": "Costume collection",
+      "notes": "Female; holiday attire; 22.47 kg; caught 2026-12-22 Shah Alam. Protect costume; no battle investment; replace with better same costume if obtained. IVs estimated from screenshot bars.",
+      "source": "22 Dec 2026 review: IMG_0703.webp",
+      "ivPercent": 0.2222222222,
+      "sourceRow": null
+    },
+    {
+      "id": "P130",
+      "pokemon": "Tangela",
+      "cp": 463,
+      "form": "Shadow",
+      "size": "XL",
+      "attack": 4,
+      "defence": 5,
+      "hpIV": 15,
+      "status": "Keep",
+      "role": "Showcase / Shadow representative",
+      "notes": "Male; 69.58 kg; XL height label visible; caught 2026-10-07 Shah Alam. Preserve as Tangela for Showcase and Shadow collection; do not purify or invest now; not labelled a top PvP candidate. IVs estimated from screenshot bars.",
+      "source": "22 Dec 2026 review: IMG_0704.webp",
+      "ivPercent": 0.5333333333,
+      "sourceRow": null
+    },
+    {
+      "id": "P131",
+      "pokemon": "Cranidos",
+      "cp": 175,
+      "form": null,
+      "size": null,
+      "attack": 6,
+      "defence": 11,
+      "hpIV": 9,
+      "status": "Keep",
+      "role": "Collection / future Rampardos",
+      "notes": "Male; 29.95 kg; height 0.77 m; caught 2026-10-13 Subang Jaya. User confirms ONLY Cranidos. Retain until better replacement; low level and modest IVs make heavy investment low priority. Candy count obscured; no evolution recommended now. IVs estimated from screenshot bars.",
+      "source": "22 Dec 2026 review: IMG_0705.webp",
+      "ivPercent": 0.5777777778,
+      "sourceRow": null
+    },
+    {
+      "id": "P132",
+      "pokemon": "Grookey",
+      "cp": 599,
+      "form": null,
+      "size": null,
+      "attack": 15,
+      "defence": 10,
+      "hpIV": 12,
+      "status": "Review",
+      "role": "Transfer candidate",
+      "notes": "Male; 6.12 kg; caught 2026-10-26 Kuala Lumpur; 43 candy. CP607 preferred general battle evolution candidate; same Attack, higher Defence, lower HP. Difference small; transfer recommended NOT confirmed. BIG comment does not verify XL. IVs estimated from screenshot bars.",
+      "source": "22 Dec 2026 review: IMG_0706.webp",
+      "ivPercent": 0.8222222222,
+      "sourceRow": null
+    },
+    {
+      "id": "P133",
+      "pokemon": "Grookey",
+      "cp": 607,
+      "form": null,
+      "size": null,
+      "attack": 15,
+      "defence": 14,
+      "hpIV": 10,
+      "status": "Keep",
+      "role": "Future Rillaboom",
+      "notes": "Male; 6.44 kg; caught 2026-12-22 Subang Jaya; 43 candy. Preferred over CP599 on overall IVs with same 15 Attack. Save candy and final evolution for verified Frenzy Plant opportunity; no evolution/power-up confirmed. Personal heaviest and BIG comment do not establish XL. IVs estimated from screenshot bars.",
+      "source": "22 Dec 2026 review: IMG_0707.webp",
+      "ivPercent": 0.8666666667,
+      "sourceRow": null
     }
   ]
 }
