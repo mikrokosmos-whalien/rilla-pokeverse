@@ -2257,9 +2257,9 @@
       "attack": 9,
       "defence": 3,
       "hpIV": 15,
-      "status": "Review",
+      "status": "Transferred",
       "role": "Transfer candidate",
-      "notes": "Male; 22.6 kg; XS height label; caught 2026-12-22 Subang Jaya; 9 candy. Low Defence and duplicate; transfer recommended NOT confirmed; XS not keep reason. IVs estimated from appraisal bars.",
+      "notes": "Male; 22.6 kg; XS height label; caught 2026-12-22 Subang Jaya; 9 candy. Low Defence and duplicate; transfer confirmed by user 2026-12-22; XS not keep reason. IVs estimated from appraisal bars.",
       "source": "22 Dec 2026 review: IMG_0711.webp",
       "ivPercent": 0.6,
       "sourceRow": null
@@ -2273,9 +2273,9 @@
       "attack": 11,
       "defence": 15,
       "hpIV": 2,
-      "status": "Review",
+      "status": "Transferred",
       "role": "Transfer candidate",
-      "notes": "Male; 44.95 kg; caught 2026-12-22 Subang Jaya; 9 candy. Low HP IV and redundant; CP47 retained provisionally. Transfer recommended NOT confirmed. IVs estimated from appraisal bars.",
+      "notes": "Male; 44.95 kg; caught 2026-12-22 Subang Jaya; 9 candy. Low HP IV and redundant; CP47 retained provisionally. transfer confirmed by user 2026-12-22. IVs estimated from appraisal bars.",
       "source": "22 Dec 2026 review: IMG_0712.webp",
       "ivPercent": 0.6222222222,
       "sourceRow": null
