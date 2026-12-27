@@ -4,7 +4,7 @@
     "sourceVersion": "1.6",
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
-    "recordCount": 166,
+    "recordCount": 169,
     "lastReviewedAt": "2026-12-27"
   },
   "records": [
@@ -2662,6 +2662,54 @@
       "notes": "76.73 kg; caught 2026-12-25 Shah Alam; 21 candy; low HP IV, low level, redundant. Tiny/lightest not keep reasons. transfer confirmed by user 2026-12-27. IVs estimated from appraisal bars.",
       "source": "27 Dec 2026 review: IMG_0835.webp",
       "ivPercent": 0.5333333333,
+      "sourceRow": null
+    },
+    {
+      "id": "P167",
+      "pokemon": "Delibird",
+      "cp": 441,
+      "form": null,
+      "size": null,
+      "attack": 10,
+      "defence": 12,
+      "hpIV": 12,
+      "status": "Keep",
+      "role": "Regular collection",
+      "notes": "Male; 18.93 kg; caught 2026-12-27 Kuala Lumpur. Retain regular non-costume representative; no investment. BIG comment alone does not establish XL; height partly obscured. IVs estimated from appraisal bars.",
+      "source": "27 Dec 2026 review: IMG_0843.webp",
+      "ivPercent": 0.7555555556,
+      "sourceRow": null
+    },
+    {
+      "id": "P168",
+      "pokemon": "Delibird",
+      "cp": 446,
+      "form": "Costume",
+      "size": null,
+      "attack": 12,
+      "defence": 13,
+      "hpIV": 10,
+      "status": "Keep",
+      "role": "Costume collection / size candidate",
+      "notes": "Female; holiday bow; 24.95 kg; caught 2026-12-25 Klang. Preferred costume over CP719 with higher IVs in all three stats; personal heaviest/massive comment, exact size badge obscured so XL/XXL unverified. Keep without investment. IVs estimated from appraisal bars.",
+      "source": "27 Dec 2026 review: IMG_0844.webp",
+      "ivPercent": 0.7777777778,
+      "sourceRow": null
+    },
+    {
+      "id": "P169",
+      "pokemon": "Delibird",
+      "cp": 719,
+      "form": "Costume",
+      "size": null,
+      "attack": 7,
+      "defence": 4,
+      "hpIV": 2,
+      "status": "Review",
+      "role": "Transfer candidate",
+      "notes": "Female; holiday bow; 11.61 kg; caught 2026-12-23 Shah Alam. Same costume CP446 has higher IVs in every stat and larger visible size; higher CP does not justify duplicate. Transfer recommended NOT confirmed; tiny/lightest not keep reasons. IVs estimated from appraisal bars.",
+      "source": "27 Dec 2026 review: IMG_0845.webp",
+      "ivPercent": 0.2888888889,
       "sourceRow": null
     }
   ]
