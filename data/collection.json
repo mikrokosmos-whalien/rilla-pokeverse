@@ -4,7 +4,7 @@
     "sourceVersion": "1.6",
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
-    "recordCount": 173,
+    "recordCount": 174,
     "lastReviewedAt": "2026-12-27"
   },
   "records": [
@@ -2774,6 +2774,22 @@
       "notes": "Female; 21.17 kg; XL height badge visible; caught 2026-10-14 Subang Jaya; 166 shared candy. Preserve as Charcadet for Showcase; also strong appraisal but CP415 preferred battle evolution. No evolution or power-up recommended now. IVs estimated from appraisal bars.",
       "source": "27 Dec 2026 review: IMG_0850.webp",
       "ivPercent": 0.9111111111,
+      "sourceRow": null
+    },
+    {
+      "id": "P174",
+      "pokemon": "Axew",
+      "cp": 343,
+      "form": "Shadow",
+      "size": null,
+      "attack": 15,
+      "defence": 11,
+      "hpIV": 15,
+      "status": "Keep",
+      "role": "Future Shadow Haxorus",
+      "notes": "Male; Best Buddy ribbon and active CP boost visible (CP343 boosted); 12.21 kg; 0.51 m; caught 2026-09-15 Subang Jaya. IVs estimated 15/11/15. 126 candy, 2 XL, 1502196 Stardust; Iron Tail / Frustration; 418.7 km walked. Hold final evolution and power-ups until Frustration removal and verified Breaking Swipe plan; do not purify. Evolution total 25+100 candy, leaves 1 at current balance. No evolution/power-up confirmed. Matches historical evolution snapshot E117 CP343, not extra inventory.",
+      "source": "27 Dec 2026 IMG_0853.png / IMG_0854.webp; historical E117",
+      "ivPercent": 0.9111111111111111,
       "sourceRow": null
     }
   ]
