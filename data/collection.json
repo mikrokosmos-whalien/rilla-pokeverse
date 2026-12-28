@@ -4,8 +4,8 @@
     "sourceVersion": "1.6",
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
-    "recordCount": 174,
-    "lastReviewedAt": "2026-12-27"
+    "recordCount": 175,
+    "lastReviewedAt": "2026-12-28"
   },
   "records": [
     {
@@ -2790,6 +2790,22 @@
       "notes": "Male; Best Buddy ribbon and active CP boost visible (CP343 boosted); 12.21 kg; 0.51 m; caught 2026-09-15 Subang Jaya. IVs estimated 15/11/15. 126 candy, 2 XL, 1502196 Stardust; Iron Tail / Frustration; 418.7 km walked. Hold final evolution and power-ups until Frustration removal and verified Breaking Swipe plan; do not purify. Evolution total 25+100 candy, leaves 1 at current balance. No evolution/power-up confirmed. Matches historical evolution snapshot E117 CP343, not extra inventory.",
       "source": "27 Dec 2026 IMG_0853.png / IMG_0854.webp; historical E117",
       "ivPercent": 0.9111111111111111,
+      "sourceRow": null
+    },
+    {
+      "id": "P175",
+      "pokemon": "Honedge",
+      "cp": 893,
+      "form": null,
+      "size": null,
+      "attack": 15,
+      "defence": 15,
+      "hpIV": 15,
+      "status": "Keep",
+      "role": "Hundo collection / future evolution",
+      "notes": "Female; favourite; current buddy; 2.54 kg, 0.96 m; personal tallest, no XL badge. Egg received 2026-10-22 Shah Alam; appraisal date 2026-11-01. Psycho Cut / Iron Head; 91 candy, 20 XL. Recommend first evolution to Doublade for generic evolution task (25 candy leaves 66); evolution NOT confirmed. Keep hundo; defer power-ups and second move.",
+      "source": "28 Dec 2026 review: IMG_0860.png / IMG_0861.png / IMG_0862.webp",
+      "ivPercent": 1,
       "sourceRow": null
     }
   ]
