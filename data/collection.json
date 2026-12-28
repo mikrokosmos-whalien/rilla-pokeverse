@@ -4,7 +4,7 @@
     "sourceVersion": "1.6",
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
-    "recordCount": 179,
+    "recordCount": 181,
     "lastReviewedAt": "2026-12-28"
   },
   "records": [
@@ -2193,9 +2193,9 @@
       "attack": 6,
       "defence": 8,
       "hpIV": 15,
-      "status": "Keep",
-      "role": "Temporary Ice raid evolution candidate",
-      "notes": "Highest-CP Galarian Darumaka in reviewed set; hold for better specimen; do not invest Stardust yet. IVs estimated from the appraisal bars in the storage review.",
+      "status": "Review",
+      "role": "Transfer candidate",
+      "notes": "Highest-CP Galarian Darumaka in reviewed set; hold for better specimen; do not invest Stardust yet. IVs estimated from the appraisal bars in the storage review. 28 Dec review: new Galarian CP1026 (estimated 14 Attack) preferred as general battle evolution over this 6 Attack specimen; transfer recommended NOT confirmed.",
       "source": "22 Dec 2026 review: IMG_0696.png / IMG_0697–0701.webp",
       "ivPercent": 0.6444444444444445,
       "sourceRow": null
@@ -2870,6 +2870,38 @@
       "notes": "Male; 181.4 kg; caught 2026-09-12 Kuala Lumpur. IVs estimated 4/8/6. Low level and poor IVs; keep until replacement Gyarados evolution confirmed, then transfer recommended. No transfer confirmed.",
       "source": "28 Dec 2026 review: IMG_0864.png / IMG_0868.webp",
       "ivPercent": 0.4,
+      "sourceRow": null
+    },
+    {
+      "id": "P180",
+      "pokemon": "Darumaka",
+      "cp": 1026,
+      "form": "Galarian",
+      "size": null,
+      "attack": 14,
+      "defence": 1,
+      "hpIV": 11,
+      "status": "Keep",
+      "role": "Preferred future Ice evolution / size candidate",
+      "notes": "Female; 59.21 kg; caught 2026-12-27 Kuala Lumpur; 31 shared candy. Estimated 14/1/11 from appraisal. Preferred general battle evolution over CP752 due to much higher Attack and current CP. Massive comment and tallest label, exact height/size badge obscured; no XL/XXL inferred. Compare height with existing CP58 before releasing that size keeper. No evolution or power-up confirmed.",
+      "source": "28 Dec 2026 review: IMG_0869.webp",
+      "ivPercent": 0.5777777777777777,
+      "sourceRow": null
+    },
+    {
+      "id": "P181",
+      "pokemon": "Darumaka",
+      "cp": 504,
+      "form": "Galarian",
+      "size": null,
+      "attack": 10,
+      "defence": 14,
+      "hpIV": 6,
+      "status": "Review",
+      "role": "Transfer candidate",
+      "notes": "Female; 23.62 kg; caught 2026-12-25 Subang Jaya; 31 shared candy. Estimated 10/14/6; no current capped-league build planned. Prefer CP1026 as general battle evolution; small size not keep reason. Transfer recommended NOT confirmed.",
+      "source": "28 Dec 2026 review: IMG_0870.webp",
+      "ivPercent": 0.6666666666666666,
       "sourceRow": null
     }
   ]
