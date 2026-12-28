@@ -2794,17 +2794,17 @@
     },
     {
       "id": "P175",
-      "pokemon": "Honedge",
-      "cp": 893,
+      "pokemon": "Doublade",
+      "cp": 1570,
       "form": null,
       "size": null,
       "attack": 15,
       "defence": 15,
       "hpIV": 15,
       "status": "Keep",
-      "role": "Hundo collection / future evolution",
-      "notes": "Female; favourite; current buddy; 2.54 kg, 0.96 m; personal tallest, no XL badge. Egg received 2026-10-22 Shah Alam; appraisal date 2026-11-01. Psycho Cut / Iron Head; 91 candy, 20 XL. Recommend first evolution to Doublade for generic evolution task (25 candy leaves 66); evolution NOT confirmed. Keep hundo; defer power-ups and second move.",
-      "source": "28 Dec 2026 review: IMG_0860.png / IMG_0861.png / IMG_0862.webp",
+      "role": "Hundo collection / future Aegislash",
+      "notes": "Female; favourite; evolved from hundo Honedge CP893 to Doublade CP1570, confirmed by user 2026-12-28. IVs remain 15/15/15. 66 candy remaining after 25-candy evolution (calculated); 20 XL last seen. Need 34 more candy to reach 100 for Aegislash. Above Great League cap; no power-up or second move confirmed. Pre-evolution measurements: 2.54 kg, 0.96 m, no XL badge; pre-evolution moves Psycho Cut / Iron Head, evolved moves not yet verified. Egg received 2026-10-22 Shah Alam; appraisal date 2026-11-01.",
+      "source": "28 Dec 2026 review: IMG_0860.png / IMG_0861.png / IMG_0862.webp / IMG_0863.png evolution preview / user completion confirmation",
       "ivPercent": 1,
       "sourceRow": null
     }
