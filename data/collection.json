@@ -4,7 +4,7 @@
     "sourceVersion": "1.6",
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
-    "recordCount": 214,
+    "recordCount": 217,
     "lastReviewedAt": "2026-12-29"
   },
   "records": [
@@ -3430,6 +3430,54 @@
       "notes": "Female; 5.48 kg; caught 2026-12-29 Shah Alam. Hold for potential capped-league evolution review; exact rank/evolved CP not calculated, no investment. Small size not keep reason. Estimated IVs from appraisal; 649 shared candy.",
       "source": "29 Dec 2026 IMG_0936.webp",
       "ivPercent": 0.6888888888888889,
+      "sourceRow": null
+    },
+    {
+      "id": "P215",
+      "pokemon": "Geodude",
+      "cp": 428,
+      "form": "Alolan",
+      "size": null,
+      "attack": 3,
+      "defence": 10,
+      "hpIV": 12,
+      "status": "Keep",
+      "role": "Distinct form collection",
+      "notes": "Female; 24.09 kg; caught 2026-12-04 Subang Jaya. Retain only shown Alolan Rock/Electric representative; no investment. 78 shared candy; IVs estimated from bars.",
+      "source": "29 Dec 2026 IMG_0938.webp",
+      "ivPercent": 0.5555555555555556,
+      "sourceRow": null
+    },
+    {
+      "id": "P216",
+      "pokemon": "Graveler",
+      "cp": 1588,
+      "form": null,
+      "size": null,
+      "attack": 11,
+      "defence": 12,
+      "hpIV": 7,
+      "status": "Review",
+      "role": "Transfer candidate",
+      "notes": "Male; 84.55 kg; caught 2026-10-20 Shah Alam. Regular Geodude CP537 preferred future evolution with higher Attack and HP, one less Defence. No current use planned; transfer recommended NOT confirmed. 78 shared candy; IVs estimated from bars.",
+      "source": "29 Dec 2026 IMG_0939.webp",
+      "ivPercent": 0.6666666666666666,
+      "sourceRow": null
+    },
+    {
+      "id": "P217",
+      "pokemon": "Geodude",
+      "cp": 537,
+      "form": null,
+      "size": null,
+      "attack": 13,
+      "defence": 11,
+      "hpIV": 14,
+      "status": "Keep",
+      "role": "Preferred regular evolution candidate",
+      "notes": "Male; 17.13 kg; caught 2026-10-15 Shah Alam. Preferred regular specimen, estimated 84% IVs. No immediate evolution/power-up; small size not keep reason. 78 shared candy; IVs estimated from bars.",
+      "source": "29 Dec 2026 IMG_0940.webp",
+      "ivPercent": 0.8444444444444444,
       "sourceRow": null
     }
   ]
