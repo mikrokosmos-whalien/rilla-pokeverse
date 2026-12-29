@@ -3409,9 +3409,9 @@
       "attack": 15,
       "defence": 10,
       "hpIV": 11,
-      "status": "Review",
-      "role": "Transfer candidate",
-      "notes": "Male; 9.16 kg; caught 2026-12-29 Kuala Lumpur. CP410 has same Attack/HP and higher Defence; transfer recommended NOT confirmed. Estimated IVs from appraisal; 649 shared candy.",
+      "status": "Transferred",
+      "role": "Transfer history",
+      "notes": "Male; 9.16 kg; caught 2026-12-29 Kuala Lumpur. CP410 has same Attack/HP and higher Defence; Transfer confirmed by user 2026-12-29. Estimated IVs from appraisal; 649 shared candy.",
       "source": "29 Dec 2026 IMG_0934.webp",
       "ivPercent": 0.8,
       "sourceRow": null
