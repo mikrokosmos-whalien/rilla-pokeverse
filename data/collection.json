@@ -4,7 +4,7 @@
     "sourceVersion": "1.6",
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
-    "recordCount": 217,
+    "recordCount": 220,
     "lastReviewedAt": "2026-12-29"
   },
   "records": [
@@ -3478,6 +3478,54 @@
       "notes": "Male; 17.13 kg; caught 2026-10-15 Shah Alam. Preferred regular specimen, estimated 84% IVs. No immediate evolution/power-up; small size not keep reason. 78 shared candy; IVs estimated from bars.",
       "source": "29 Dec 2026 IMG_0940.webp",
       "ivPercent": 0.8444444444444444,
+      "sourceRow": null
+    },
+    {
+      "id": "P218",
+      "pokemon": "Dunsparce",
+      "cp": 904,
+      "form": null,
+      "size": null,
+      "attack": 11,
+      "defence": 10,
+      "hpIV": 6,
+      "status": "Keep",
+      "role": "Size check pending",
+      "notes": "Female; 19.42 kg; caught 2026-12-29 Shah Alam. HUGE dialogue; exact height/XL badge obscured. Existing CP1461 recorded Great League keeper; hold CP904 only until size badge checked, no investment. 36 candy. IVs estimated from screenshot bars.",
+      "source": "29 Dec 2026 IMG_0941.webp",
+      "ivPercent": 0.6,
+      "sourceRow": null
+    },
+    {
+      "id": "P219",
+      "pokemon": "Pidove",
+      "cp": 513,
+      "form": null,
+      "size": null,
+      "attack": 12,
+      "defence": 5,
+      "hpIV": 15,
+      "status": "Keep",
+      "role": "Temporary collection / future replacement",
+      "notes": "Male; 1.57 kg; 0.27 m; caught 2026-12-29 Shah Alam. Only recorded family specimen, not confirmed only owned. Retain temporarily; seek stronger specimen before investment. 19 candy. IVs estimated from screenshot bars.",
+      "source": "29 Dec 2026 IMG_0942.webp",
+      "ivPercent": 0.7111111111111111,
+      "sourceRow": null
+    },
+    {
+      "id": "P220",
+      "pokemon": "Qwilfish",
+      "cp": 743,
+      "form": "Shadow",
+      "size": null,
+      "attack": 15,
+      "defence": 11,
+      "hpIV": 11,
+      "status": "Keep",
+      "role": "Shadow collection / future review",
+      "notes": "Male; 2.58 kg; 0.4 m; caught 2026-12-29 Shah Alam. Johtonian Water/Poison form. Estimated 82% IVs; keep Shadow, no purification or power-up recommended. IVs estimated from screenshot bars.",
+      "source": "29 Dec 2026 IMG_0943.webp",
+      "ivPercent": 0.8222222222222222,
       "sourceRow": null
     }
   ]
