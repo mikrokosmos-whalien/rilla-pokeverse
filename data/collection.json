@@ -4,7 +4,7 @@
     "sourceVersion": "1.6",
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
-    "recordCount": 206,
+    "recordCount": 207,
     "lastReviewedAt": "2026-12-29"
   },
   "records": [
@@ -769,9 +769,9 @@
       "attack": null,
       "defence": null,
       "hpIV": null,
-      "status": "Verify current",
-      "role": "Raids",
-      "notes": "Absent from 9 Dec family search; no longer in current inventory; disposition unconfirmed",
+      "status": "No longer owned",
+      "role": "Historical record",
+      "notes": "Absent from 9 Dec family search; no longer in current inventory; disposition unconfirmed User explicitly confirmed 2026-12-29 this CP is no longer owned; disposition (transfer/evolution/other) not specified. Exclude from current inventory.",
       "source": "9 Dec storage screenshot",
       "ivPercent": null,
       "sourceRow": 52
@@ -977,9 +977,9 @@
       "attack": 9,
       "defence": 15,
       "hpIV": 11,
-      "status": "Review",
-      "role": null,
-      "notes": "Transfer recommended; still present in latest screenshot; not confirmed",
+      "status": "No longer owned",
+      "role": "Historical record",
+      "notes": "Transfer recommended; still present in latest screenshot; not confirmed User explicitly confirmed 2026-12-29 this CP is no longer owned; disposition (transfer/evolution/other) not specified. Exclude from current inventory.",
       "source": "9 Dec screenshots / user confirmation",
       "ivPercent": 0.7777777778,
       "sourceRow": 65
@@ -3302,6 +3302,22 @@
       "notes": "Male; 4.57 kg; caught 2026-12-25 Subang Jaya; estimated 4/12/9. Retain current higher-CP regular pink representative; low Attack/higher Defence alternative to CP682, exact PvP rank/usefulness unverified. No power-up recommended. 49 shared candy; IVs estimated from appraisal bars.",
       "source": "29 Dec 2026 review: IMG_0920.webp",
       "ivPercent": 0.5555555555555556,
+      "sourceRow": null
+    },
+    {
+      "id": "P207",
+      "pokemon": "Mudkip",
+      "cp": 283,
+      "form": null,
+      "size": null,
+      "attack": 13,
+      "defence": 14,
+      "hpIV": 15,
+      "status": "Keep",
+      "role": "High-IV regular / future Swampert candidate",
+      "notes": "Male; 4.57 kg; caught 2026-12-09 Shah Alam; estimated 13/14/15 (93%). Preferred recorded regular Mudkip by overall IVs; Marshtomp CP1006 appraisal unknown. Retain separately from Shadow CP247. Tiny/lightest not keep reason. No evolution/power-up confirmed; save for suitable future Swampert move plan.",
+      "source": "29 Dec 2026 review: IMG_0921.webp",
+      "ivPercent": 0.9333333333333333,
       "sourceRow": null
     }
   ]
