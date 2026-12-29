@@ -4,7 +4,7 @@
     "sourceVersion": "1.6",
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
-    "recordCount": 191,
+    "recordCount": 192,
     "lastReviewedAt": "2026-12-29"
   },
   "records": [
@@ -3062,6 +3062,22 @@
       "notes": "Female; 10.87 kg; 0.87 m; caught 2026-10-26 Shah Alam. Estimated 15/13/8 (80%). Retain existing evolved stage for alternative branch collection, alongside high-IV Oddish; no immediate investment. No transfer recommended; BIG comment alone not a size keep reason.",
       "source": "29 Dec 2026 review: IMG_0894.png / IMG_0896.webp",
       "ivPercent": 0.8,
+      "sourceRow": null
+    },
+    {
+      "id": "P192",
+      "pokemon": "Magikarp",
+      "cp": 136,
+      "form": "Dynamax",
+      "size": null,
+      "attack": 11,
+      "defence": 11,
+      "hpIV": 10,
+      "status": "Review",
+      "role": "Transfer candidate",
+      "notes": "Distinct from P176 despite identical CP136. Male; 10.07 kg; 56 HP; caught 2026-12-28 Shah Alam. Estimated 11/11/10 from appraisal bars. Existing P176 weighs 6.9 kg, has 59 HP and estimated 10/12/14, preferred overall for task evolution. Transfer this 10.07 kg specimen recommended NOT confirmed. No evolution/power-up.",
+      "source": "29 Dec 2026 review: IMG_0897.webp",
+      "ivPercent": 0.7111111111111111,
       "sourceRow": null
     }
   ]
