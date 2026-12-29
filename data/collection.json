@@ -4,7 +4,7 @@
     "sourceVersion": "1.6",
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
-    "recordCount": 201,
+    "recordCount": 203,
     "lastReviewedAt": "2026-12-29"
   },
   "records": [
@@ -3222,6 +3222,38 @@
       "notes": "Female; 68.87 kg; 0.71 m; caught 2026-12-02 Subang Jaya; estimated 89% IVs. Retain existing evolved specimen; no power-up recommended. Mud Bomb visible, full moveset unverified. 51 shared candy; IVs estimated from appraisal bars.",
       "source": "29 Dec 2026 review: IMG_0906(1).png / IMG_0912.webp",
       "ivPercent": 0.8888888888888888,
+      "sourceRow": null
+    },
+    {
+      "id": "P202",
+      "pokemon": "Ditto",
+      "cp": 286,
+      "form": null,
+      "size": null,
+      "attack": 3,
+      "defence": 10,
+      "hpIV": 13,
+      "status": "Review",
+      "role": "Transfer candidate",
+      "notes": "4.9 kg; caught 2026-09-22 Shah Alam. Estimated 3/10/13; CP224 preferred overall-IV collection representative. BIG dialogue and personal heaviest alone do not establish XL/XXL or justify duplicate; no verified size badge. Transfer recommended NOT confirmed. IVs estimated from appraisal bars.",
+      "source": "29 Dec 2026 review: IMG_0914.webp",
+      "ivPercent": 0.5777777777777777,
+      "sourceRow": null
+    },
+    {
+      "id": "P203",
+      "pokemon": "Ditto",
+      "cp": 224,
+      "form": null,
+      "size": null,
+      "attack": 11,
+      "defence": 15,
+      "hpIV": 10,
+      "status": "Keep",
+      "role": "Preferred regular collection",
+      "notes": "3.71 kg; caught 2026-12-25 Subang Jaya. Estimated 11/15/10 (80%); preferred overall-IV keeper of pair. No investment recommended. Exact size badge obscured; no size category inferred. IVs estimated from appraisal bars.",
+      "source": "29 Dec 2026 review: IMG_0915.webp",
+      "ivPercent": 0.8,
       "sourceRow": null
     }
   ]
