@@ -4,7 +4,7 @@
     "sourceVersion": "1.6",
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
-    "recordCount": 212,
+    "recordCount": 214,
     "lastReviewedAt": "2026-12-29"
   },
   "records": [
@@ -3398,6 +3398,38 @@
       "notes": "Male; favourite; 5.61 kg; 0.67 m; caught 2026-09-12 Kuala Lumpur. Estimated 13/14/15 (93%). Preferred regular evolution candidate; keep alongside Dynamax CP620. No evolution/power-up confirmed. IVs estimated from appraisal bars; candy balance obscured.",
       "source": "29 Dec 2026 review: IMG_0924.png / IMG_0930.webp",
       "ivPercent": 0.9333333333333333,
+      "sourceRow": null
+    },
+    {
+      "id": "P213",
+      "pokemon": "Charmander",
+      "cp": 538,
+      "form": null,
+      "size": null,
+      "attack": 15,
+      "defence": 10,
+      "hpIV": 11,
+      "status": "Review",
+      "role": "Transfer candidate",
+      "notes": "Male; 9.16 kg; caught 2026-12-29 Kuala Lumpur. CP410 has same Attack/HP and higher Defence; transfer recommended NOT confirmed. Estimated IVs from appraisal; 649 shared candy.",
+      "source": "29 Dec 2026 IMG_0934.webp",
+      "ivPercent": 0.8,
+      "sourceRow": null
+    },
+    {
+      "id": "P214",
+      "pokemon": "Charmander",
+      "cp": 66,
+      "form": null,
+      "size": null,
+      "attack": 5,
+      "defence": 11,
+      "hpIV": 15,
+      "status": "Keep",
+      "role": "Provisional capped-league evolution candidate",
+      "notes": "Female; 5.48 kg; caught 2026-12-29 Shah Alam. Hold for potential capped-league evolution review; exact rank/evolved CP not calculated, no investment. Small size not keep reason. Estimated IVs from appraisal; 649 shared candy.",
+      "source": "29 Dec 2026 IMG_0936.webp",
+      "ivPercent": 0.6888888888888889,
       "sourceRow": null
     }
   ]
