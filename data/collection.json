@@ -4,7 +4,7 @@
     "sourceVersion": "1.6",
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
-    "recordCount": 203,
+    "recordCount": 206,
     "lastReviewedAt": "2026-12-29"
   },
   "records": [
@@ -3254,6 +3254,54 @@
       "notes": "3.71 kg; caught 2026-12-25 Subang Jaya. Estimated 11/15/10 (80%); preferred overall-IV keeper of pair. No investment recommended. Exact size badge obscured; no size category inferred. IVs estimated from appraisal bars.",
       "source": "29 Dec 2026 review: IMG_0915.webp",
       "ivPercent": 0.8,
+      "sourceRow": null
+    },
+    {
+      "id": "P204",
+      "pokemon": "Corsola",
+      "cp": 575,
+      "form": "Galarian",
+      "size": null,
+      "attack": 4,
+      "defence": 10,
+      "hpIV": 12,
+      "status": "Keep",
+      "role": "Distinct form collection / future review",
+      "notes": "Male; 0.42 kg; caught 2026-09-24 Shah Alam. White Ghost-type Galarian form; retain separately from pink Corsola. Estimated 4/10/12. No evolution or power-up recommended; exact PvP rank not verified. 49 shared candy; IVs estimated from appraisal bars.",
+      "source": "29 Dec 2026 review: IMG_0918.webp",
+      "ivPercent": 0.5777777777777777,
+      "sourceRow": null
+    },
+    {
+      "id": "P205",
+      "pokemon": "Corsola",
+      "cp": 682,
+      "form": null,
+      "size": null,
+      "attack": 14,
+      "defence": 5,
+      "hpIV": 15,
+      "status": "Review",
+      "role": "Transfer candidate",
+      "notes": "Male; 4.89 kg; caught 2026-09-19 Shah Alam; estimated 14/5/15. Duplicate pink regular form; retain higher-level CP1141 as current collection representative, with lower-Attack/higher-Defence alternative profile. Not an exact PvP rank comparison. No verified XL/XXL badge. Transfer recommended NOT confirmed. 49 shared candy; IVs estimated from appraisal bars.",
+      "source": "29 Dec 2026 review: IMG_0919.webp",
+      "ivPercent": 0.7555555555555555,
+      "sourceRow": null
+    },
+    {
+      "id": "P206",
+      "pokemon": "Corsola",
+      "cp": 1141,
+      "form": null,
+      "size": null,
+      "attack": 4,
+      "defence": 12,
+      "hpIV": 9,
+      "status": "Keep",
+      "role": "Preferred regular collection / future capped-league review",
+      "notes": "Male; 4.57 kg; caught 2026-12-25 Subang Jaya; estimated 4/12/9. Retain current higher-CP regular pink representative; low Attack/higher Defence alternative to CP682, exact PvP rank/usefulness unverified. No power-up recommended. 49 shared candy; IVs estimated from appraisal bars.",
+      "source": "29 Dec 2026 review: IMG_0920.webp",
+      "ivPercent": 0.5555555555555556,
       "sourceRow": null
     }
   ]
