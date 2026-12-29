@@ -4,7 +4,7 @@
     "sourceVersion": "1.6",
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
-    "recordCount": 189,
+    "recordCount": 191,
     "lastReviewedAt": "2026-12-29"
   },
   "records": [
@@ -3030,6 +3030,38 @@
       "notes": "Male; 74.89 kg; caught 2026-12-29 Kuala Lumpur; personal heaviest/tallest and massive appraisal. Exact height and XL/XXL badge obscured; do not infer size classification. Estimated 14/4/11 from bars. Hold for size check, no battle investment. 181 shared candy; no evolution/power-up confirmed.",
       "source": "29 Dec 2026 review: IMG_0884.png / IMG_0885.webp",
       "ivPercent": 0.6444444444444445,
+      "sourceRow": null
+    },
+    {
+      "id": "P190",
+      "pokemon": "Oddish",
+      "cp": 450,
+      "form": null,
+      "size": null,
+      "attack": 13,
+      "defence": 15,
+      "hpIV": 15,
+      "status": "Keep",
+      "role": "High-IV collection / future evolution",
+      "notes": "Female; 6.89 kg; caught 2026-12-29 Kuala Lumpur. Estimated 13/15/15 (96%); preferred overall-IV specimen. 17 shared candy visible; retain without immediate evolution/power-up. BIG appraisal not treated as verified XL. Future branch undecided.",
+      "source": "29 Dec 2026 review: IMG_0894.png / IMG_0895.webp",
+      "ivPercent": 0.9555555555555556,
+      "sourceRow": null
+    },
+    {
+      "id": "P191",
+      "pokemon": "Gloom",
+      "cp": 1121,
+      "form": null,
+      "size": null,
+      "attack": 15,
+      "defence": 13,
+      "hpIV": 8,
+      "status": "Keep",
+      "role": "Collection / alternative evolution branch",
+      "notes": "Female; 10.87 kg; 0.87 m; caught 2026-10-26 Shah Alam. Estimated 15/13/8 (80%). Retain existing evolved stage for alternative branch collection, alongside high-IV Oddish; no immediate investment. No transfer recommended; BIG comment alone not a size keep reason.",
+      "source": "29 Dec 2026 review: IMG_0894.png / IMG_0896.webp",
+      "ivPercent": 0.8,
       "sourceRow": null
     }
   ]
