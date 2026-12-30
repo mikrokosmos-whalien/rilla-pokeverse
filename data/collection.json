@@ -4,7 +4,7 @@
     "sourceVersion": "1.6",
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
-    "recordCount": 237,
+    "recordCount": 238,
     "lastReviewedAt": "2026-12-30"
   },
   "records": [
@@ -465,10 +465,10 @@
       "attack": 11,
       "defence": 14,
       "hpIV": 15,
-      "status": "Keep",
-      "role": "Future Golisopod / PvP",
-      "notes": "Male; 13.65 kg; approx. 0.54 m; caught 2026-09-13; appraisal IVs estimated; best regular of reviewed specimens; save 400 candy",
-      "source": "7 Dec screenshots / IMG_0265.webp",
+      "status": "Review",
+      "role": "Transfer recommended — regular duplicate",
+      "notes": "Male; 13.65 kg; approx. 0.54 m; caught 2026-09-13 in Subang Jaya; estimated IVs 11/14/15. Reviewed 2026-12-30 against CP426: equal IV total, lower Attack. Transfer recommended for gym/Rocket-focused storage; not confirmed. No exact PvP rank calculated.",
+      "source": "7 Dec screenshots / IMG_0265.webp / 30 Dec screenshots",
       "ivPercent": 0.8888888889,
       "sourceRow": 33
     },
@@ -1458,9 +1458,9 @@
       "defence": 8,
       "hpIV": 3,
       "status": "Keep",
-      "role": "Shadow collection / future Golisopod",
-      "notes": "Female; 3.34 kg lightest; approx. 0.38 m; caught 2026-12-04; appraisal IVs estimated; retain until better Shadow arrives",
-      "source": "IMG_0264.webp",
+      "role": "Shadow collection",
+      "notes": "Female; 3.34 kg; approx. 0.28 m; caught 2026-12-04 in Subang Jaya; estimated IVs 1/8/3. Keep existing Shadow representative until a better replacement; no power-up, evolution or purification recommended. Small size is not the keep reason.",
+      "source": "IMG_0264.webp / 30 Dec screenshots",
       "ivPercent": 0.2666666667,
       "sourceRow": null
     },
@@ -3798,6 +3798,22 @@
       "notes": "Female; 1.55 kg; caught 2026-11-28 Shah Alam; 82% IVs. Keep evolved representative; massive comment badge obscured, no size category inferred. No investment. IVs estimated from bars.",
       "source": "30 Dec 2026 IMG_0984.webp",
       "ivPercent": 0.8222222222222222,
+      "sourceRow": null
+    },
+    {
+      "id": "P238",
+      "pokemon": "Wimpod",
+      "cp": 426,
+      "form": null,
+      "size": null,
+      "attack": 15,
+      "defence": 14,
+      "hpIV": 11,
+      "status": "Keep",
+      "role": "Preferred regular / future Golisopod",
+      "notes": "Male; 12.44 kg; approx. 0.53 m; caught 2026-12-30 in Shah Alam. Estimated IVs 15/14/11; preferred over CP203 for general gym/Rocket investment due to higher Attack. 37 shared candy shown; save candy, no investment now.",
+      "source": "30 Dec 2026 Wimpod screenshots",
+      "ivPercent": 0.8888888888888888,
       "sourceRow": null
     }
   ]
