@@ -4,7 +4,7 @@
     "sourceVersion": "1.6",
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
-    "recordCount": 261,
+    "recordCount": 264,
     "lastReviewedAt": "2026-12-31"
   },
   "records": [
@@ -4182,6 +4182,54 @@
       "notes": "Female;6.45 kg;approx0.49 m;caught2026-12-29 Shah Alam. Estimated14/15/13 (93%). Only recorded Swirlix family specimen. Massive dialogue, XL/XXL badge obscured; size unverified, not needed for keep decision. No immediate spending or evolution recommended.",
       "source": "30 Dec 2026 latest catch screenshots IMG_1028–1030",
       "ivPercent": 0.9333333333333333,
+      "sourceRow": null
+    },
+    {
+      "id": "P262",
+      "pokemon": "Golett",
+      "cp": 120,
+      "form": null,
+      "size": null,
+      "attack": 15,
+      "defence": 8,
+      "hpIV": 15,
+      "status": "Keep",
+      "role": "Preferred regular / future Golurk",
+      "notes": "70.08 kg;approx0.81 m;caught2026-10-17 Shah Alam. Best IV total and15 Attack; retain long-term specimen. Small size not keep reason; no investment now. IVs estimated from appraisal bars.",
+      "source": "31 Dec 2026 Golett review screenshots IMG_1031–1034",
+      "ivPercent": 0.8444444444444444,
+      "sourceRow": null
+    },
+    {
+      "id": "P263",
+      "pokemon": "Golett",
+      "cp": 144,
+      "form": null,
+      "size": null,
+      "attack": 8,
+      "defence": 8,
+      "hpIV": 9,
+      "status": "Review",
+      "role": "Transfer recommended — duplicate",
+      "notes": "49.52 kg;approx0.82 m;caught2026-12-25 Shah Alam. CP120 has equal Defence and higher Attack/HP. Transfer recommended, not confirmed. IVs estimated from appraisal bars.",
+      "source": "31 Dec 2026 Golett review screenshots IMG_1031–1034",
+      "ivPercent": 0.5555555555555556,
+      "sourceRow": null
+    },
+    {
+      "id": "P264",
+      "pokemon": "Golett",
+      "cp": 589,
+      "form": null,
+      "size": null,
+      "attack": 10,
+      "defence": 5,
+      "hpIV": 13,
+      "status": "Review",
+      "role": "Size check before duplicate transfer",
+      "notes": "110.17 kg;approx1.16 m;caught2026-12-29 Shah Alam. CP120 exceeds all three IVs. BIG appraisal dialogue; XL/XXL badge obscured. Hold for size check; recommend transfer if neither XL nor XXL. No spending. IVs estimated from appraisal bars.",
+      "source": "31 Dec 2026 Golett review screenshots IMG_1031–1034",
+      "ivPercent": 0.6222222222222222,
       "sourceRow": null
     }
   ]
