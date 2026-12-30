@@ -4,7 +4,7 @@
     "sourceVersion": "1.6",
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
-    "recordCount": 258,
+    "recordCount": 261,
     "lastReviewedAt": "2026-12-30"
   },
   "records": [
@@ -2401,9 +2401,9 @@
       "attack": 15,
       "defence": 5,
       "hpIV": 11,
-      "status": "Keep",
-      "role": "Temporary collection / budget battle backup / size review",
-      "notes": "Male; 68.7 kg; caught 2026-12-21 Singapore. 15 Attack and high current CP; retain without further spending; personal heaviest and HUGE appraisal, exact XL/XXL badge obscured; size not verified. Full moveset not shown. IVs estimated from screenshot bars. Reconfirmed present 2026-12-29; 181 shared candy visible; existing recommendation unchanged.",
+      "status": "Review",
+      "role": "Size check before duplicate transfer",
+      "notes": "Male; 68.7 kg; caught 2026-12-21 Singapore. 15 Attack and high current CP; retain without further spending; personal heaviest and HUGE appraisal, exact XL/XXL badge obscured; size not verified. Full moveset not shown. IVs estimated from screenshot bars. Reconfirmed present 2026-12-29; 181 shared candy visible; existing recommendation unchanged. 30 Dec: new regular2032 has much better Defence/HP and overall IV total. Hold2158 pending its previously obscured XL/XXL classification; if no special size, recommend transfer as redundant. No transfer confirmed.",
       "source": "22 Dec 2026 review: IMG_0722.webp / 29 Dec 2026 IMG_0887.webp",
       "ivPercent": 0.6888888889,
       "sourceRow": null
@@ -4134,6 +4134,54 @@
       "notes": "Male;38.24 kg;approx1.24 m;caught2026-12-02 Subang Jaya. Retain only existing Vigoroth; no immediate investment or evolution recommended. Exact PvP rank not calculated. 85 shared candy. IVs estimated from appraisal bars.",
       "source": "30 Dec 2026 Slakoth family screenshots",
       "ivPercent": 0.8,
+      "sourceRow": null
+    },
+    {
+      "id": "P259",
+      "pokemon": "Hitmonlee",
+      "cp": 2032,
+      "form": null,
+      "size": null,
+      "attack": 13,
+      "defence": 14,
+      "hpIV": 14,
+      "status": "Keep",
+      "role": "Preferred regular collection / budget battle option",
+      "notes": "Male;47.22 kg;approx1.51 m;caught2026-12-30 Shah Alam. Estimated13/14/14 (91%). Stronger overall appraisal than existing2158 (15/5/11); retain new regular without spending. Keep Shadow919 separately. 186 shared candy.",
+      "source": "30 Dec 2026 latest catch screenshots IMG_1028–1030",
+      "ivPercent": 0.9111111111111111,
+      "sourceRow": null
+    },
+    {
+      "id": "P260",
+      "pokemon": "Charmander",
+      "cp": 398,
+      "form": null,
+      "size": null,
+      "attack": 12,
+      "defence": 10,
+      "hpIV": 13,
+      "status": "Review",
+      "role": "Transfer recommended — duplicate",
+      "notes": "Male;6.1 kg;approx0.49 m;caught2026-12-29 Shah Alam. Estimated12/10/13. Existing543 (14/11/14) exceeds all three IVs; existing410 remains preferred higher-Attack regular. Transfer recommended, not confirmed. 656 shared candy.",
+      "source": "30 Dec 2026 latest catch screenshots IMG_1028–1030",
+      "ivPercent": 0.7777777777777778,
+      "sourceRow": null
+    },
+    {
+      "id": "P261",
+      "pokemon": "Swirlix",
+      "cp": 498,
+      "form": null,
+      "size": null,
+      "attack": 14,
+      "defence": 15,
+      "hpIV": 13,
+      "status": "Keep",
+      "role": "High-IV collection / future Slurpuff option",
+      "notes": "Female;6.45 kg;approx0.49 m;caught2026-12-29 Shah Alam. Estimated14/15/13 (93%). Only recorded Swirlix family specimen. Massive dialogue, XL/XXL badge obscured; size unverified, not needed for keep decision. No immediate spending or evolution recommended.",
+      "source": "30 Dec 2026 latest catch screenshots IMG_1028–1030",
+      "ivPercent": 0.9333333333333333,
       "sourceRow": null
     }
   ]
