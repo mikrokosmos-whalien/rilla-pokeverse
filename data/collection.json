@@ -5,7 +5,7 @@
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
     "recordCount": 261,
-    "lastReviewedAt": "2026-12-30"
+    "lastReviewedAt": "2026-12-31"
   },
   "records": [
     {
@@ -4161,9 +4161,9 @@
       "attack": 12,
       "defence": 10,
       "hpIV": 13,
-      "status": "Review",
-      "role": "Transfer recommended — duplicate",
-      "notes": "Male;6.1 kg;approx0.49 m;caught2026-12-29 Shah Alam. Estimated12/10/13. Existing543 (14/11/14) exceeds all three IVs; existing410 remains preferred higher-Attack regular. Transfer recommended, not confirmed. 656 shared candy.",
+      "status": "Transferred",
+      "role": "Transfer history",
+      "notes": "Male;6.1 kg;approx0.49 m;caught2026-12-29 Shah Alam. Estimated12/10/13. Existing543 (14/11/14) exceeds all three IVs; existing410 remains preferred higher-Attack regular. Transfer confirmed by user 2026-12-31. 656 shared candy.",
       "source": "30 Dec 2026 latest catch screenshots IMG_1028–1030",
       "ivPercent": 0.7777777777777778,
       "sourceRow": null
