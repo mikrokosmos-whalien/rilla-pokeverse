@@ -4,7 +4,7 @@
     "sourceVersion": "1.6",
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
-    "recordCount": 227,
+    "recordCount": 230,
     "lastReviewedAt": "2026-12-30"
   },
   "records": [
@@ -3601,9 +3601,9 @@
       "attack": 13,
       "defence": 3,
       "hpIV": 14,
-      "status": "Keep",
-      "role": "Temporary regular collection",
-      "notes": "Male; 22.1 kg; caught 2026-12-30 Shah Alam; 102 candy. Only recorded Growlithe family, not confirmed only owned. Hold until other family specimens compared; no investment. IVs estimated from bars; obscured size labels not inferred.",
+      "status": "Review",
+      "role": "Transfer candidate",
+      "notes": "Male; 22.1 kg; caught 2026-12-30 Shah Alam; 102 candy. Only recorded Growlithe family, not confirmed only owned. Hold until other family specimens compared; no investment. IVs estimated from bars; obscured size labels not inferred. Family review 2026-12-30: CP522 preferred overall-IV regular keeper; transfer CP395 recommended NOT confirmed.",
       "source": "30 Dec 2026 IMG_0967.webp",
       "ivPercent": 0.6666666666666666,
       "sourceRow": null
@@ -3638,6 +3638,54 @@
       "notes": "10.26 kg; caught 2026-12-29 Shah Alam. Existing Electrode873 retained; no separate build planned. transfer confirmed by user 2026-12-30. IVs estimated from bars; obscured size labels not inferred.",
       "source": "30 Dec 2026 IMG_0969.webp",
       "ivPercent": 0.6888888888888889,
+      "sourceRow": null
+    },
+    {
+      "id": "P228",
+      "pokemon": "Growlithe",
+      "cp": 522,
+      "form": null,
+      "size": null,
+      "attack": 12,
+      "defence": 15,
+      "hpIV": 15,
+      "status": "Keep",
+      "role": "Preferred regular / future evolution",
+      "notes": "Female; 25.87 kg; caught 2026-12-03 Shah Alam; estimated 93% IVs. Preferred regular keeper. HUGE dialogue, exact badge obscured; no size category inferred. 102 shared candy; estimated IVs; no evolution/power-up.",
+      "source": "30 Dec 2026 IMG_0971.webp",
+      "ivPercent": 0.9333333333333333,
+      "sourceRow": null
+    },
+    {
+      "id": "P229",
+      "pokemon": "Growlithe",
+      "cp": 545,
+      "form": "Hisuian",
+      "size": null,
+      "attack": 11,
+      "defence": 13,
+      "hpIV": 14,
+      "status": "Keep",
+      "role": "Distinct form collection / future evolution",
+      "notes": "Male; 29.77 kg; caught 2026-10-20 Subang Jaya; estimated 84% IVs. Fire/Rock Hisuian form retained separately. 102 shared candy; estimated IVs; no evolution/power-up.",
+      "source": "30 Dec 2026 IMG_0972.webp",
+      "ivPercent": 0.8444444444444444,
+      "sourceRow": null
+    },
+    {
+      "id": "P230",
+      "pokemon": "Arcanine",
+      "cp": 1979,
+      "form": null,
+      "size": null,
+      "attack": 11,
+      "defence": 7,
+      "hpIV": 11,
+      "status": "Keep",
+      "role": "Existing evolved collection / temporary battle backup",
+      "notes": "Female; 84.05 kg; caught 2026-10-07 Shah Alam; estimated 64% IVs. Retain existing evolved specimen without further investment; full moves unverified. 102 shared candy; estimated IVs; no evolution/power-up.",
+      "source": "30 Dec 2026 IMG_0973.webp",
+      "ivPercent": 0.6444444444444445,
       "sourceRow": null
     }
   ]
