@@ -4,7 +4,7 @@
     "sourceVersion": "1.6",
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
-    "recordCount": 230,
+    "recordCount": 232,
     "lastReviewedAt": "2026-12-30"
   },
   "records": [
@@ -3686,6 +3686,38 @@
       "notes": "Female; 84.05 kg; caught 2026-10-07 Shah Alam; estimated 64% IVs. Retain existing evolved specimen without further investment; full moves unverified. 102 shared candy; estimated IVs; no evolution/power-up.",
       "source": "30 Dec 2026 IMG_0973.webp",
       "ivPercent": 0.6444444444444445,
+      "sourceRow": null
+    },
+    {
+      "id": "P231",
+      "pokemon": "Wooper",
+      "cp": 442,
+      "form": null,
+      "size": null,
+      "attack": 4,
+      "defence": 6,
+      "hpIV": 6,
+      "status": "Keep",
+      "role": "Regular form collection / future review",
+      "notes": "Female; 6.94 kg; 0.36 m; caught 2026-12-30 Shah Alam. Only recorded regular blue Wooper; retain temporarily as distinct form. No investment. 60 shared candy visible; IVs estimated from bars.",
+      "source": "30 Dec 2026 IMG_0975.webp",
+      "ivPercent": 0.35555555555555557,
+      "sourceRow": null
+    },
+    {
+      "id": "P232",
+      "pokemon": "Wooper",
+      "cp": 23,
+      "form": "Paldean; Costume",
+      "size": null,
+      "attack": 0,
+      "defence": 11,
+      "hpIV": 15,
+      "status": "Keep",
+      "role": "Costume collection / provisional capped-league candidate",
+      "notes": "Female; 10.85 kg; 0.42 m; caught 2026-12-25 Shah Alam; holiday hat. Estimated 0/11/15, promising low-Attack profile but exact evolved PvP rank and evolution eligibility not checked. Keep without investment; hold CP458 comparison and costume CP385 until rank comparison before any transfer. 60 shared candy visible; IVs estimated from bars.",
+      "source": "30 Dec 2026 IMG_0976.webp",
+      "ivPercent": 0.5777777777777777,
       "sourceRow": null
     }
   ]
