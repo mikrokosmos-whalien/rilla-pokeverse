@@ -4,7 +4,7 @@
     "sourceVersion": "1.6",
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
-    "recordCount": 267,
+    "recordCount": 272,
     "lastReviewedAt": "2026-12-31"
   },
   "records": [
@@ -627,7 +627,7 @@
       "hpIV": null,
       "status": "Verify current",
       "role": "Gym defence",
-      "notes": null,
+      "notes": " Not shown in31Dec2026 current evolutionary-family list; current identity/ownership unresolved. Do not infer evolution or transfer from CP alone.",
       "source": "Earlier review; last known CP",
       "ivPercent": null,
       "sourceRow": 43
@@ -643,7 +643,7 @@
       "hpIV": null,
       "status": "Verify current",
       "role": "Gym defence",
-      "notes": null,
+      "notes": " Not shown in31Dec2026 current evolutionary-family list; current identity/ownership unresolved. Do not infer evolution or transfer from CP alone.",
       "source": "Earlier review; last known CP",
       "ivPercent": null,
       "sourceRow": 44
@@ -659,7 +659,7 @@
       "hpIV": null,
       "status": "Verify current",
       "role": "Gym defence",
-      "notes": null,
+      "notes": " Not shown in31Dec2026 current evolutionary-family list; current identity/ownership unresolved. Do not infer evolution or transfer from CP alone.",
       "source": "Earlier review; last known CP",
       "ivPercent": null,
       "sourceRow": 45
@@ -867,7 +867,7 @@
       "hpIV": null,
       "status": "Verify current",
       "role": null,
-      "notes": null,
+      "notes": " Not shown in31Dec2026 current evolutionary-family list; current identity/ownership unresolved. Do not infer evolution or transfer from CP alone.",
       "source": "Earlier review; last known CP",
       "ivPercent": null,
       "sourceRow": 58
@@ -883,7 +883,7 @@
       "hpIV": null,
       "status": "Verify current",
       "role": null,
-      "notes": null,
+      "notes": " Not shown in31Dec2026 current evolutionary-family list; current identity/ownership unresolved. Do not infer evolution or transfer from CP alone.",
       "source": "Earlier review; last known CP",
       "ivPercent": null,
       "sourceRow": 59
@@ -899,7 +899,7 @@
       "hpIV": null,
       "status": "Verify current",
       "role": null,
-      "notes": null,
+      "notes": " Not shown in31Dec2026 current evolutionary-family list; current identity/ownership unresolved. Do not infer evolution or transfer from CP alone.",
       "source": "Earlier review; last known CP",
       "ivPercent": null,
       "sourceRow": 60
@@ -2053,7 +2053,7 @@
       "status": "Keep",
       "role": "Future Incineroar",
       "ivPercent": 0.9555555555555556,
-      "notes": "Male; 27 kg; 0.66 m; date shown 2026-10-29, Shah Alam; user confirms egg-hatched origin; estimated IVs 13/15/15. User confirms previously hatched Litten; original Litten CP/record ID unknown, so do not merge or mark any existing Litten evolved without identification. 113 candy; final evolution costs 100. Hold Torracat for verified Blast Burn opportunity; Incineroar evolution NOT confirmed.",
+      "notes": "Male; 27 kg; 0.66 m; date shown 2026-10-29, Shah Alam; user confirms egg-hatched origin; estimated IVs 13/15/15. User confirms previously hatched Litten; original Litten CP/record ID unknown, so do not merge or mark any existing Litten evolved without identification. 113 candy; final evolution costs 100. Hold Torracat for verified Blast Burn opportunity; Incineroar evolution NOT confirmed. Reconfirmed present in31Dec2026 family list;121shared candy. No final evolution confirmed.",
       "source": "17 Dec 2026 screenshots IMG_0380.png / IMG_0381.webp"
     },
     {
@@ -4278,6 +4278,86 @@
       "notes": "Male;15.21 kg;approx0.62 m;caught2026-09-12 Kuala Lumpur. Favourite visible; retain distinct party-hat costume despite low IVs; no spending. User confirms neither XL nor XXL. 146 shared candy. IVs estimated from appraisal bars.",
       "source": "31 Dec2026 Rattata family screenshots IMG_1038–1041",
       "ivPercent": 0.4222222222222222,
+      "sourceRow": null
+    },
+    {
+      "id": "P268",
+      "pokemon": "Litten",
+      "cp": 579,
+      "form": null,
+      "size": null,
+      "attack": 12,
+      "defence": 15,
+      "hpIV": 15,
+      "status": "Review",
+      "role": "Transfer recommended — duplicate",
+      "notes": "Male;2.9 kg;approx0.42 m;caught2026-12-31 Shah Alam. ExistingTorracat967 (13/15/15) has equal Defence/HP and higher Attack, and is already evolved. 121 shared candy. Transfer recommended, not confirmed. IVs estimated from appraisal bars.",
+      "source": "31 Dec2026 Litten and Munchlax family screenshots IMG_1058–1064",
+      "ivPercent": 0.9333333333333333,
+      "sourceRow": null
+    },
+    {
+      "id": "P269",
+      "pokemon": "Munchlax",
+      "cp": 1039,
+      "form": null,
+      "size": null,
+      "attack": 11,
+      "defence": 12,
+      "hpIV": 14,
+      "status": "Review",
+      "role": "Transfer recommended — baby duplicate",
+      "notes": "Male;90.77 kg;approx0.57 m;caught2026-12-31 Kuala Lumpur. Existing1065 preferred baby representative with higher Attack and overall IV total; only1lessHP IV. 213 shared candy. Transfer recommended, not confirmed. IVs estimated from appraisal bars.",
+      "source": "31 Dec2026 Litten and Munchlax family screenshots IMG_1058–1064",
+      "ivPercent": 0.8222222222222222,
+      "sourceRow": null
+    },
+    {
+      "id": "P270",
+      "pokemon": "Munchlax",
+      "cp": 1048,
+      "form": null,
+      "size": null,
+      "attack": 12,
+      "defence": 14,
+      "hpIV": 11,
+      "status": "Review",
+      "role": "Size check before duplicate transfer",
+      "notes": "Female;155.15 kg;approx0.71 m;caught2026-12-06 Shah Alam. Massive appraisal dialogue; XL/XXL badge obscured. Hold for size check;1065 retained as primary baby. No spending. IVs estimated from appraisal bars.",
+      "source": "31 Dec2026 Litten and Munchlax family screenshots IMG_1058–1064",
+      "ivPercent": 0.8222222222222222,
+      "sourceRow": null
+    },
+    {
+      "id": "P271",
+      "pokemon": "Munchlax",
+      "cp": 1065,
+      "form": null,
+      "size": null,
+      "attack": 15,
+      "defence": 12,
+      "hpIV": 13,
+      "status": "Keep",
+      "role": "Preferred baby collection",
+      "notes": "Male;126.14 kg;approx0.68 m;caught2026-10-01 Shah Alam. Best overall IV total of three Munchlax (89%) and15Attack. Retain as baby; no evolution or spending recommended. Size badge obscured, no inferred XL/XXL. IVs estimated from appraisal bars.",
+      "source": "31 Dec2026 Litten and Munchlax family screenshots IMG_1058–1064",
+      "ivPercent": 0.8888888888888888,
+      "sourceRow": null
+    },
+    {
+      "id": "P272",
+      "pokemon": "Snorlax",
+      "cp": 2537,
+      "form": null,
+      "size": null,
+      "attack": 15,
+      "defence": 12,
+      "hpIV": 9,
+      "status": "Keep",
+      "role": "Existing gym defence option",
+      "notes": "Male;478.76 kg;approx2.07 m;caught2026-11-05 Subang Jaya. Existing evolved specimen,239HP; retain without spending. Other historical Snorlax CP records unresolved; do not presume they are this specimen. Earthquake visible; full moveset not supplied. 213 shared candy. IVs estimated from appraisal bars.",
+      "source": "31 Dec2026 Litten and Munchlax family screenshots IMG_1058–1064",
+      "ivPercent": 0.8,
       "sourceRow": null
     }
   ]
