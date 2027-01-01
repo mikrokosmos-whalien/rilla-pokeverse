@@ -4,7 +4,7 @@
     "sourceVersion": "1.6",
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
-    "recordCount": 274,
+    "recordCount": 276,
     "lastReviewedAt": "2027-01-01"
   },
   "records": [
@@ -4147,8 +4147,8 @@
       "hpIV": 14,
       "status": "Keep",
       "role": "Preferred regular collection / budget battle option",
-      "notes": "Male;47.22 kg;approx1.51 m;caught2026-12-30 Shah Alam. Estimated13/14/14 (91%). Stronger overall appraisal than existing2158 (15/5/11); retain new regular without spending. Keep Shadow919 separately. 186 shared candy. 2026-12-31 unobstructed screenshot: height1.51 m, no XL/XXL badge,106HP, moves Double Kick / Low Sweep;186 shared candy and14XL. No moves changed or investment confirmed.",
-      "source": "30 Dec 2026 latest catch screenshots IMG_1028–1030",
+      "notes": "Male;47.22 kg;approx1.51 m;caught2026-12-30 Shah Alam. Estimated13/14/14 (91%). Stronger overall appraisal than existing2158 (15/5/11); retain new regular without spending. Keep Shadow919 separately. 186 shared candy. 2026-12-31 unobstructed screenshot: height1.51 m, no XL/XXL badge,106HP, moves Double Kick / Low Sweep;186 shared candy and14XL. No moves changed or investment confirmed. Reconfirmed 2027-01-01 at same CP and IVs; user confirms neither XL nor XXL. No investment or transfer confirmed.",
+      "source": "30 Dec 2026 latest catch screenshots IMG_1028–1030 / 1 Jan 2027 IMG_1078.webp",
       "ivPercent": 0.9111111111111111,
       "sourceRow": null
     },
@@ -4243,8 +4243,8 @@
       "hpIV": 15,
       "status": "Keep",
       "role": "High-IV Kanto collection",
-      "notes": "Male;3.9 kg;approx0.31 m;caught2026-12-31 Shah Alam. Estimated13/12/15 (89%). Retain only recorded ordinary Kanto Rattata; no evolution/power-up needed. User confirms neither XL nor XXL. 146 shared candy. IVs estimated from appraisal bars.",
-      "source": "31 Dec2026 Rattata family screenshots IMG_1038–1041",
+      "notes": "Male;3.9 kg;approx0.31 m;caught2026-12-31 Shah Alam. Estimated13/12/15 (89%). Retain only recorded ordinary Kanto Rattata; no evolution/power-up needed. User confirms neither XL nor XXL. 146 shared candy. IVs estimated from appraisal bars. Reconfirmed 2027-01-01 at same CP and IVs; user confirms neither XL nor XXL. No investment or transfer confirmed.",
+      "source": "31 Dec2026 Rattata family screenshots IMG_1038–1041 / 1 Jan 2027 IMG_1075.webp",
       "ivPercent": 0.8888888888888888,
       "sourceRow": null
     },
@@ -4390,6 +4390,38 @@
       "role": "Transfer candidate",
       "source": "1 Jan 2027 screenshots IMG_1072–1074 and user size confirmation",
       "ivPercent": 0.7777777777777778,
+      "sourceRow": null
+    },
+    {
+      "id": "P275",
+      "pokemon": "Lickitung",
+      "cp": 213,
+      "form": null,
+      "size": null,
+      "attack": 8,
+      "defence": 8,
+      "hpIV": 12,
+      "status": "Review",
+      "role": "Dex evolution check / transfer candidate",
+      "notes": "Male;70HP;89.97kg;caught2026-12-31 Shah Alam. Estimated8/8/12 from appraisal bars. User confirms neither XL nor XXL; HUGE dialogue is not a size badge. No existing Lickitung/Lickilicky inventory record found. Hold only if Lickilicky registration needed; otherwise recommend transfer. No battle investment. Transfer/evolution NOT confirmed.",
+      "source": "1 Jan 2027 IMG_1076.webp",
+      "ivPercent": 0.6222222222222222,
+      "sourceRow": null
+    },
+    {
+      "id": "P276",
+      "pokemon": "Makuhita",
+      "cp": 624,
+      "form": null,
+      "size": null,
+      "attack": 9,
+      "defence": 8,
+      "hpIV": 6,
+      "status": "Review",
+      "role": "Transfer candidate",
+      "notes": "Male;134HP;92.38kg;caught2026-12-31 Shah Alam. Estimated9/8/6 from appraisal bars. User confirms neither XL nor XXL.63shared candy. No existing Makuhita/Hariyama inventory record found. Transfer recommended; if Hariyama unregistered and seeking Dex entry or evolution research, may evolve first for50candy. No power-up recommended. Transfer/evolution NOT confirmed.",
+      "source": "1 Jan 2027 IMG_1077.webp",
+      "ivPercent": 0.5111111111111111,
       "sourceRow": null
     }
   ]
