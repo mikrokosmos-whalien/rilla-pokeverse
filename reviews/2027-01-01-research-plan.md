@@ -19,3 +19,6 @@ No power-ups, CP changes, catches, raids or reward claims confirmed. Preserve co
 
 ## Confirmed update — Machamp power-ups
 User confirmation and IMG_1087.webp confirm five power-ups completed, CP1288 to1502;123HP.9800Stardust and10Machop candy spent. Visible balances1534878Stardust,194candy,52CandyXL. Based on these actions, all three shown field power-up tasks satisfied; Keldeo power-ups expected5/20; Diancie expected5/25. Research counters not re-screenshotted, reward claims not confirmed. Catch and Shadow Raid counts have no new evidence. No further investment performed.
+
+## Next preview — not completed
+IMG_1088.webp shows Machamp CP1502 to2146 for42600Stardust and38Machop candy, consistent with requested15additional power-ups. Recommend proceed as useful Gigantamax Machamp investment; expected cumulative20Fighting-type power-ups, completing Keldeo power-up task and bringing Diancie to20/25. Based on last confirmed balances, would leave1492278Stardust and156Machop candy before any other gains/spend. CP remains1502 in inventory until confirmation. No reward claims or further power-ups confirmed.
