@@ -16,3 +16,6 @@ Prefer useful Fighting-type investment. P037 Gigantamax Machamp last recorded CP
 Five Fighting-type power-ups should complete all three shown field tasks, advance Hooves power-ups to5/20 and Glitz to5/25. Twenty total Fighting-type power-ups would satisfy Hooves power-ups and bring Glitz to20/25; five additional power-ups of any Pokemon would finish Glitz. Do not commit to20/25 in advance of cost check. Catch25 more Fighting types independently; power-ups do not advance catch count. Four more Shadow Raid wins needed for visible Marshadow task; Max Battles do not substitute for Shadow Raids.
 
 No power-ups, CP changes, catches, raids or reward claims confirmed. Preserve collection records unchanged pending evidence.
+
+## Confirmed update — Machamp power-ups
+User confirmation and IMG_1087.webp confirm five power-ups completed, CP1288 to1502;123HP.9800Stardust and10Machop candy spent. Visible balances1534878Stardust,194candy,52CandyXL. Based on these actions, all three shown field power-up tasks satisfied; Keldeo power-ups expected5/20; Diancie expected5/25. Research counters not re-screenshotted, reward claims not confirmed. Catch and Shadow Raid counts have no new evidence. No further investment performed.
