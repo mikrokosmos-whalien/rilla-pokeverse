@@ -25,3 +25,6 @@ IMG_1088.webp shows Machamp CP1502 to2146 for42600Stardust and38Machop candy, co
 
 ## Confirmed second batch
 User and IMG_1089.webp confirm15further power-ups, Machamp nowCP2146 with147HP.20total Fighting-type power-ups completed today. Keldeo power-up requirement satisfied20/20;Diancie expected20/25, pending research screenshot. Visible balances1494603Stardust,156Machop candy,52CandyXL. Next single power-up4000Stardust and3candy. No further power-ups or reward claims inferred. Request five-power-up cost preview for final Diancie requirement if continuing Machamp investment.
+
+## Final five preview — not completed
+IMG_1090.webp shows CP2146to2361 for20500Stardust and18Machop candy, consistent with five requested power-ups. Recommend proceed then stop power-ups for now. Would complete Diancie25/25 and bring today's total investment to72900Stardust and66Machop candy across25power-ups. Inventory remainsCP2146 until confirmation. Projected balances1474103Stardust,138Machop candy,52CandyXL if no intervening gains/spend. Reward claims and actual research counters remain unconfirmed.
