@@ -4,7 +4,7 @@
     "sourceVersion": "1.6",
     "importedAt": "2026-12-14",
     "sourceSheet": "Collection",
-    "recordCount": 272,
+    "recordCount": 274,
     "lastReviewedAt": "2027-01-01"
   },
   "records": [
@@ -4358,6 +4358,38 @@
       "notes": "Male;478.76 kg;approx2.07 m;caught2026-11-05 Subang Jaya. Existing evolved specimen,239HP; retain without spending. Other historical Snorlax CP records unresolved; do not presume they are this specimen. Earthquake visible; full moveset not supplied. 213 shared candy. IVs estimated from appraisal bars.",
       "source": "31 Dec2026 Litten and Munchlax family screenshots IMG_1058–1064",
       "ivPercent": 0.8,
+      "sourceRow": null
+    },
+    {
+      "id": "P273",
+      "pokemon": "Glameow",
+      "cp": 385,
+      "attack": 12,
+      "defence": 13,
+      "hpIV": 14,
+      "notes": "Female;77HP;3.01kg;caught2026-09-27 Shah Alam.3-star.55shared candy. User confirms neither XL nor XXL. Purugly already owned/registered; living Pokedex not a goal. Recommend transfer to free storage; no evolution or spending needed. Transfer NOT confirmed. IVs estimated from appraisal bars.",
+      "form": null,
+      "size": null,
+      "status": "Review",
+      "role": "Transfer candidate",
+      "source": "1 Jan 2027 screenshots IMG_1072–1074 and user size confirmation",
+      "ivPercent": 0.8666666666666667,
+      "sourceRow": null
+    },
+    {
+      "id": "P274",
+      "pokemon": "Purugly",
+      "cp": 755,
+      "attack": 14,
+      "defence": 10,
+      "hpIV": 11,
+      "notes": "Female;92HP;40.57kg;caught2027-01-01 Subang Jaya.2-star.55shared candy. User confirms neither XL nor XXL. Already registered; not a priority battle investment for user's goals. Recommend transfer to free storage; transfer NOT confirmed. IVs estimated from appraisal bars.",
+      "form": null,
+      "size": null,
+      "status": "Review",
+      "role": "Transfer candidate",
+      "source": "1 Jan 2027 screenshots IMG_1072–1074 and user size confirmation",
+      "ivPercent": 0.7777777777777778,
       "sourceRow": null
     }
   ]
